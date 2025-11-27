@@ -1,0 +1,2 @@
+# Hotel Management Terminal Project: Python
+It is a simple terminal-based project having various functions which helps the hotel management to manage the records with check-in, check-out process and bill generation.
